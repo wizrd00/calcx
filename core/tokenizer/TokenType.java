@@ -1,3 +1,5 @@
+package calcx.core.tokenizer;
+
 public enum TokenType {
 	OPT,
 	NUM,

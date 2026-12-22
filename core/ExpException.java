@@ -1,4 +1,6 @@
-public class ExpExpression extends Exception {
+package calcx.core;
+
+public class ExpException extends Exception {
 	public ExpException(String msg)
 	{
 		super(msg);

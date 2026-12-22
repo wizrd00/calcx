@@ -6,7 +6,7 @@ public class Token {
 
 	public Token(String token, TokenType type)
 	{
-		this.value = TokenValue(token);
+		this.value = new TokenValue(token);
 		this.type = type;
 	}
 }

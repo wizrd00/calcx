@@ -4,7 +4,19 @@ import java.util.LinkedHashSet;
 import java.util.HashMap;
 
 public class Exp {
-	Set<String> variables();
-	double evaluate(Map<String, double> vals) throws ExpException;
-	String toFullInfix();
+	LinkedHashSet<String> variables()
+	{
+		return null;
+	}
+
+	public double evaluate(HashMap<String, Double> vals)
+		throws ExpException
+	{
+		return 0.0;
+	}
+
+	String toFullInfix()
+	{
+		return "";
+	}
 }
