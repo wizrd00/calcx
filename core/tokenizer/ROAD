@@ -1,0 +1,8 @@
+what does the tokenizer do?
+it's gonna convert something like this :
+	2 + (a * b) - x
+to something like this :
+	[NUM(2), OPT(+), OPAR('('), VAR(a), OPT(*),
+	 VAR(b), CPAR(')'), OPT(-), VAR(X)]
+
+the tokenizer doesn't judge the exp, it just tokenizes
