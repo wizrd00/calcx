@@ -1,0 +1,8 @@
+String -> [Tokenizer -> Parser] -> Tree
+
+how it works
+1.user writes exp
+2.the app create a class of engine and calls parse() method
+3.the app calls variables() method of Expression class that parse() returned
+4.the app gets value of vars from user then calls evaluate() method with them
+5.then shows the result to the user
